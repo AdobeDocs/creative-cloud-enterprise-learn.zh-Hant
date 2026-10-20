@@ -30,6 +30,6 @@ ht-degree: 4%
 ---
 # 使用Firefly為行銷活動建立傳單內容
 
-瞭解如何在Adobe Express中使用由Adobe Firefly提供支援的「文字轉影像」，從全球飯店行銷活動建立當地語系化內容。 此教學課程使用新的[Adobe Express](https://www.adobe.com/express/)。
+瞭解如何在Adobe Express中使用由Adobe Firefly提供支援的「文字轉影像」，從全球飯店行銷活動建立當地語系化內容。 此教學課程使用新的[Adobe Express](https://www.adobe.com/tw/express/)。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3443595?captions=chi_hant&quality=12&learn=on&hidetitle=true)

@@ -33,6 +33,6 @@ ht-degree: 2%
 
 瞭解如何為行銷活動開發創意內容。 在此工作流程中，品牌產品經理會在Adobe Express中啟動新專案，並建立頁面，供團隊捨棄概念、影像和想法，集思廣益並與他人分享。 團隊成員同時編輯即時新增他們的影像和想法。 每個團隊成員都使用[CC Libraries](cc-libraries.md)中既有的品牌資產和文字的組合來影像傳達想法。 設計人員將在Creative Cloud應用程式中設計的原型加入展示板中，當它們建立新的修訂版本時，會自動連結和更新。
 
-此教學課程使用新的[Adobe Express](https://www.adobe.com/express/)。
+此教學課程使用新的[Adobe Express](https://www.adobe.com/tw/express/)。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3446172?captions=chi_hant&quality=12&learn=on&hidetitle=true)
