@@ -33,6 +33,6 @@ ht-degree: 3%
 
 瞭解活動行銷團隊如何建立獨特的內容來吸引線上活動的檢視者。 在此工作流程中，B2B行銷人員會使用品牌套件和程式庫中的範本，在Adobe Express中開始新專案。 B2B行銷人員會建立不同社交和Web頻道的變數，並在社群媒體和視訊託管平台上分享內容。
 
-此教學課程使用新的[Adobe Express](https://www.adobe.com/express/)。
+此教學課程使用新的[Adobe Express](https://www.adobe.com/tw/express/)。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3444990?captions=chi_hant&quality=12&learn=on&hidetitle=true)

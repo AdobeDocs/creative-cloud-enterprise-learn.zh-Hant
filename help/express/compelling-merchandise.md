@@ -33,6 +33,6 @@ ht-degree: 2%
 
 瞭解商業團隊如何在其線上商店中輕鬆建立新詳細目錄集的吸引人影像。 在此工作流程中，商品管理員會在Adobe Express中為新商品建立新範本。 行銷人員接著會建立新的Web廣告專案，並從品牌上程式庫調整文字和影像以符合其需求。 他們也會編輯新詳細目錄的行銷影片。
 
-此教學課程使用新的[Adobe Express](https://www.adobe.com/express/)。
+此教學課程使用新的[Adobe Express](https://www.adobe.com/tw/express/)。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3447142?captions=chi_hant&quality=12&learn=on&hidetitle=true)
