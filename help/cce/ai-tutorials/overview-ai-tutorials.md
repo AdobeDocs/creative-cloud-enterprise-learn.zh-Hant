@@ -7,9 +7,9 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: f7f52e4c28c9c376b51b83fc5711dc963dca0e7e
+source-git-commit: b787511cf017c97d40f0b9501ad126ff45fe69fd
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '155'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -52,3 +52,36 @@ ht-degree: 0%
   </td>
 </tr>
 </table>
+
+## Creative/藝術總監
+
+<table style="table-layout:fixed">
+<tr>
+  <td>
+   <a href="one-brief.md">
+      <img alt="午餐前簡短的二十個路線" src="../../assets/one-brief.png" />
+   </a>
+    <div>
+   午餐前<a href="one-brief.md"><strong>20個方向（從一份簡報）</strong></a>
+    </div>
+    <em>瞭解如何將創意簡報轉換為強有力視覺指導的共用展示板</em>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+</tr>
+</table>
+
