@@ -7,14 +7,14 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: 91f579e542ea780ee55aaeb65eefd213f41ed1d7
+source-git-commit: 9737f2658a0d2570b9731f78d50fa7633855cf01
 workflow-type: tm+mt
-source-wordcount: '88'
+source-wordcount: '90'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
 
-探索教學課程，協助您探索創意、建立內容，並簡化Creative Cloud的創意工作流程。 這些教學課程依角色分組：圖形Designer、Creative/藝術總監、Photoshop藝術家/潤飾師和視訊編輯器。
+探索教學課程，協助您使用Creative Cloud中的AI探索創意、建立內容及簡化創意工作流程。 這些教學課程依角色分組：圖形Designer、Creative/藝術總監、Photoshop藝術家/潤飾師和視訊編輯器。
 
 ## 圖形Designer
 
@@ -31,17 +31,17 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../assets/acrobat_PDF_whitespacer_96.png" />
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
     <div>
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../assets/acrobat_PDF_whitespacer_96.png" />
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
     <div>
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../assets/acrobat_PDF_whitespacer_96.png" />
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
     <div>
     <br>
   </td>
