@@ -9,19 +9,21 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: dec5f84efd42c91c97fc49e3043c09add3d78ed6
+source-git-commit: f7f52e4c28c9c376b51b83fc5711dc963dca0e7e
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '925'
 ht-degree: 3%
-
 ---
-
 
 # 適用於企業的Creative Cloud教學課程 {#cce-learning-hub}
 
 + [總覽](overview.md)
 + 適用於企業的 Creative Cloud {#cceoverview}
   + [總覽](cce/overview-cce.md)
+  + {hide-from-toc}[AI教學課程] {#cceaitutorials}
+    + {hide-from-toc}[總覽](cce/ai-tutorials/overview-ai-tutorials.md)
+    + {hide-from-toc}[將平面向量圖轉換為任何角度 — 無需重新繪製](cce/ai-tutorials/turn-flat-vector-art.md)
+    + {hide-from-toc}[在幾分鐘內即可形成順暢的向量模式，而非幾小時](cce/ai-tutorials/seamless-vector.md)
   + 教學課程 {#ccetutorials}
     + [適用於內容創作者的Acrobat](cce/acrobat-content-creators.md)
     + [使用CC Libraries改善CC工作流程](cce/cc-workflows-cc-libraries.md)
