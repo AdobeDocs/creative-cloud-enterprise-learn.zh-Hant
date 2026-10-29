@@ -7,9 +7,9 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: cf848c3ca49226d8264100a7c6143bff7b0cd38d
+source-git-commit: 95ceedf2be8ea49003f3e2388f3556746dee6b7a
 workflow-type: tm+mt
-source-wordcount: '266'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -105,8 +105,13 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="build-presets.md">
+      <img alt="建立預設集，以便在拍攝中維持一致的顏色" src="../../assets/build-presets.png" />
+   </a>
     <div>
+   <a href="build-presets.md"><strong>建置預設集以在整個拍攝中取得一致的顏色</strong></a>
+    </div>
+    <em>瞭解如何讓整張照片拍攝看起來一致，而不用逐一編輯每個影像</em>
     <br>
   </td>
   <td>
