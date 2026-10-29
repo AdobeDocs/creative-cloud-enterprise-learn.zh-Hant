@@ -7,9 +7,9 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: 95ceedf2be8ea49003f3e2388f3556746dee6b7a
+source-git-commit: 72601cd9612b12283c0bae7b4b21d030e8cf1d77
 workflow-type: tm+mt
-source-wordcount: '298'
+source-wordcount: '329'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -141,9 +141,14 @@ ht-degree: 0%
     <em>瞭解如何在Premiere中使用產生式延伸</em>
     <br>
   </td>
-  <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="rough-cut.md">
+      <img alt="快速取得您的粗略剪輯" src="../../assets/rough-cut.png" />
+   </a>
     <div>
+   <a href="rough-cut.m"><strong>更快取得粗略資料</strong></a>
+    </div>
+    <em>瞭解如何在Premiere中以更快的速度從訪談和B卷建立粗略剪輯，而不用拖曳每個剪輯</em>
     <br>
   </td>
   <td>
