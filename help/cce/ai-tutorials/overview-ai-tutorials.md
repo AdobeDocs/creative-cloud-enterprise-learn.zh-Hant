@@ -7,9 +7,9 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: 9737f2658a0d2570b9731f78d50fa7633855cf01
+source-git-commit: f7f52e4c28c9c376b51b83fc5711dc963dca0e7e
 workflow-type: tm+mt
-source-wordcount: '90'
+source-wordcount: '120'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -31,8 +31,13 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="seamless-vector.md">
+      <img alt="在幾分鐘內即可形成順暢的向量模式，不必等上數小時" src="../../assets/seamless-vector.png" />
+   </a>
     <div>
+   <a href="seamless-vector.md"><strong>在幾分鐘內即可形成順暢的向量模式，而非幾小時</strong></a>
+    </div>
+    <em>瞭解如何在Illustrator中建立順暢的品牌模式，而不需手動檢查每個重複的邊緣</em>
     <br>
   </td>
   <td>
