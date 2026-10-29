@@ -9,7 +9,7 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
 workflow-type: tm+mt
 source-wordcount: '976'
 ht-degree: 3%
@@ -20,7 +20,7 @@ ht-degree: 3%
 + [總覽](overview.md)
 + 適用於企業的 Creative Cloud {#cceoverview}
   + [總覽](cce/overview-cce.md)
-  + [AI教學課程] {#cceaitutorials}
+  + AI教學課程 {#cceaitutorials}
     + [總覽](cce/ai-tutorials/overview-ai-tutorials.md)
     + [將平坦向量圖轉換為任何角度 — 不重新繪製](cce/ai-tutorials/turn-flat-vector-art.md)
     + [在幾分鐘內即可形成順暢的向量模式，不必等上數小時](cce/ai-tutorials/seamless-vector.md)
@@ -29,7 +29,7 @@ ht-degree: 3%
     + [潤飾速度更快，並保持原始畫素](cce/ai-tutorials/retouch-faster.md)
     + [建立預設集，以便在拍攝中維持一致的顏色](cce/ai-tutorials/build-presets.md)
     + [填滿剪下的空隙：B卷、音訊和快結束的剪輯](cce/ai-tutorials/fill-gaps.md)
-    + {hide-from-toc}[更快取得粗略資料](cce/ai-tutorials/rough-cut.md)
+    + [快速取得您的粗略剪輯](cce/ai-tutorials/rough-cut.md)
   + 教學課程 {#ccetutorials}
     + [適用於內容創作者的Acrobat](cce/acrobat-content-creators.md)
     + [使用CC Libraries改善CC工作流程](cce/cc-workflows-cc-libraries.md)
@@ -120,7 +120,7 @@ ht-degree: 3%
 + [!DNL Adobe Firefly] {#fireflyoverview}
   + [總覽](firefly/overview-firefly.md)
   + 教學課程 {#firefly-tutorials}
-    + [&#x200B; [!DNL Adobe Firefly]的概觀](firefly/overview-of-firefly.md)
+    + [ [!DNL Adobe Firefly]的概觀](firefly/overview-of-firefly.md)
     + [探索 [!DNL Adobe Firefly]](firefly/discover.md)
     + [加速創意創意](firefly/accelerate-ideas.md)
     + [為商品建立可重複使用的場景](firefly/reusable-scenes.md)
@@ -132,11 +132,11 @@ ht-degree: 3%
     + [產生式重新上色](firefly/gen-recolor.md)
     + [如何使用 [!DNL Firefly]的範例](firefly/examples.md)
     + [提高創意效率](firefly/enable-creative-efficiency.md)
-    + [&#x200B; [!DNL Photoshop]中的橫幅廣告變化](firefly/web-banner-ad.md)
+    + [ [!DNL Photoshop]中的橫幅廣告變化](firefly/web-banner-ad.md)
     + [產生式填入 [!DNL Photoshop]](firefly/generative-fill.md)
     + [在 [!DNL Illustrator]中產生重新上色](firefly/generative-recolor.md)
   + Creative生產教學課程 {#firefly-creative-production}
-    + [&#x200B; [!DNL Adobe Firefly] Creative生產概覽](firefly/creative-production/overview-firefly-creative-production.md)
+    + [ [!DNL Adobe Firefly] Creative生產概覽](firefly/creative-production/overview-firefly-creative-production.md)
     + [背景移除與取代](firefly/creative-production/background.md)
     + {hide-from-toc}[拍照前的視覺效果](firefly/photoshoot-pre-visualization.md)
     + {hide-from-toc}[探索不含會議、標籤和模型的產品構想](firefly/explore-product-ideas.md)
@@ -176,7 +176,7 @@ ht-degree: 3%
       + {hide-from-toc}[產生大頭照](firefly/graph/templates/headshots-generation.md)
   + 網路研討會 {#firefly-webinars}
     + [使用Adobe Firefly進行實驗](firefly/webinar-experimenting.md)
-    + [大聲思考：將您的想法變成驚人的視覺效果](https://experienceleague.adobe.com/zh-hant/on-demand-events/turn-ideas-into-striking-visuals)
+    + [大聲思考：將您的想法變成驚人的視覺效果](https://experienceleague.adobe.com/en/on-demand-events/turn-ideas-into-striking-visuals)
 + [!DNL Adobe Stock] {#stockoverview}
   + [總覽](stock/overview-stock.md)
   + 教學課程 {#stocktutorials}
