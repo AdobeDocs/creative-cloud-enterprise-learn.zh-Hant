@@ -7,9 +7,9 @@ level: Beginner
 jira: KT-23021
 hide: true
 hidefromtoc: true
-source-git-commit: b787511cf017c97d40f0b9501ad126ff45fe69fd
+source-git-commit: b1cffc816ca06a24dce4b70f938c5ed0c8d36db0
 workflow-type: tm+mt
-source-wordcount: '155'
+source-wordcount: '193'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -84,4 +84,37 @@ ht-degree: 0%
   </td>
 </tr>
 </table>
+
+## Photoshop藝術家/修圖師
+
+<table style="table-layout:fixed">
+<tr>
+  <td>
+   <a href="retouch-faster.md">
+      <img alt="潤飾速度更快，並保持原始畫素" src="../../assets/retouch.png" />
+   </a>
+    <div>
+   <a href="retouch-faster.md"><strong>加快潤飾速度並保留原始畫素</strong></a>
+    </div>
+    <em>瞭解如何在Photoshop中為產品像片新增自然陰影，同時保持原始畫素不變</em>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+</tr>
+</table>
+
 
