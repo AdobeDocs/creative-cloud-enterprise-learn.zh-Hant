@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: f7f52e4c28c9c376b51b83fc5711dc963dca0e7e
+source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
 workflow-type: tm+mt
-source-wordcount: '925'
+source-wordcount: '976'
 ht-degree: 3%
 ---
 
@@ -20,10 +20,16 @@ ht-degree: 3%
 + [總覽](overview.md)
 + 適用於企業的 Creative Cloud {#cceoverview}
   + [總覽](cce/overview-cce.md)
-  + {hide-from-toc}[AI教學課程] {#cceaitutorials}
-    + {hide-from-toc}[總覽](cce/ai-tutorials/overview-ai-tutorials.md)
-    + {hide-from-toc}[將平面向量圖轉換為任何角度 — 無需重新繪製](cce/ai-tutorials/turn-flat-vector-art.md)
-    + {hide-from-toc}[在幾分鐘內即可形成順暢的向量模式，而非幾小時](cce/ai-tutorials/seamless-vector.md)
+  + AI教學課程 {#cceaitutorials}
+    + [總覽](cce/ai-tutorials/overview-ai-tutorials.md)
+    + [將平坦向量圖轉換為任何角度 — 不重新繪製](cce/ai-tutorials/turn-flat-vector-art.md)
+    + [在幾分鐘內即可形成順暢的向量模式，不必等上數小時](cce/ai-tutorials/seamless-vector.md)
+    + [午餐前簡短的二十個路線](cce/ai-tutorials/one-brief.md)
+    + [從簡介到分鏡指令碼：在生產之前探索影片方向](cce/ai-tutorials/brief-to-storyboard.md)
+    + [潤飾速度更快，並保持原始畫素](cce/ai-tutorials/retouch-faster.md)
+    + [建立預設集，以便在拍攝中維持一致的顏色](cce/ai-tutorials/build-presets.md)
+    + [填滿剪下的空隙：B卷、音訊和快結束的剪輯](cce/ai-tutorials/fill-gaps.md)
+    + [快速取得您的粗略剪輯](cce/ai-tutorials/rough-cut.md)
   + 教學課程 {#ccetutorials}
     + [適用於內容創作者的Acrobat](cce/acrobat-content-creators.md)
     + [使用CC Libraries改善CC工作流程](cce/cc-workflows-cc-libraries.md)

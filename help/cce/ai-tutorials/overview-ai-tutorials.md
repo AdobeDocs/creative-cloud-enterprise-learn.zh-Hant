@@ -3,13 +3,11 @@ title: 適用於企業的Creative Cloud AI教學課程
 description: 瞭解適用於企業人工智慧的Creative Cloud教學課程
 feature: Image Editing, Gen AI
 role: User
-level: Beginner
+level: Intermediate
 jira: KT-23021
-hide: true
-hidefromtoc: true
-source-git-commit: f7f52e4c28c9c376b51b83fc5711dc963dca0e7e
+source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '329'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -52,3 +50,116 @@ ht-degree: 0%
   </td>
 </tr>
 </table>
+
+## Creative/藝術總監
+
+<table style="table-layout:fixed">
+<tr>
+  <td>
+   <a href="one-brief.md">
+      <img alt="午餐前簡短的二十個路線" src="../../assets/one-brief.png" />
+   </a>
+    <div>
+   午餐前<a href="one-brief.md"><strong>20個方向（從一份簡報）</strong></a>
+    </div>
+    <em>瞭解如何將創意簡報轉換為強有力視覺指導的共用展示板</em>
+    <br>
+  </td>
+  <td>
+   <a href="brief-to-storyboard.md">
+      <img alt="從簡介到分鏡指令碼：在生產之前探索影片方向" src="../../assets/brief-to-storyboard.png" />
+   </a>
+    <div>
+   <a href="brief-to-storyboard.md"><strong>從簡報到分鏡指令碼：在生產之前探索視訊方向</strong></a>
+    </div>
+    <em>瞭解如何將創意簡報轉換為強有力視覺指導的共用展示板</em>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+</tr>
+</table>
+
+## Photoshop藝術家/修圖師
+
+<table style="table-layout:fixed">
+<tr>
+  <td>
+   <a href="retouch-faster.md">
+      <img alt="潤飾速度更快，並保持原始畫素" src="../../assets/retouch.png" />
+   </a>
+    <div>
+   <a href="retouch-faster.md"><strong>加快潤飾速度並保留原始畫素</strong></a>
+    </div>
+    <em>瞭解如何在Photoshop中為產品像片新增自然陰影，同時保持原始畫素不變</em>
+    <br>
+  </td>
+  <td>
+   <a href="build-presets.md">
+      <img alt="建立預設集，以便在拍攝中維持一致的顏色" src="../../assets/build-presets.png" />
+   </a>
+    <div>
+   <a href="build-presets.md"><strong>建置預設集以在整個拍攝中取得一致的顏色</strong></a>
+    </div>
+    <em>瞭解如何讓整張照片拍攝看起來一致，而不用逐一編輯每個影像</em>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+</tr>
+</table>
+
+## 視訊編輯器
+
+<table style="table-layout:fixed">
+<tr>
+  <td>
+   <a href="fill-gaps.md">
+      <img alt="填滿剪下的空隙：B卷、音訊和快結束的剪輯" src="../../assets/fill-gaps.png" />
+   </a>
+    <div>
+   <a href="fill-gaps.md"><strong>填滿剪下的空隙：B卷、音訊和快結束的剪輯</strong></a>
+    </div>
+    <em>瞭解如何在Premiere中使用產生式延伸</em>
+    <br>
+  </td>
+ <td>
+   <a href="rough-cut.md">
+      <img alt="快速取得您的粗略剪輯" src="../../assets/rough-cut.png" />
+   </a>
+    <div>
+   <a href="rough-cut.m"><strong>更快取得粗略資料</strong></a>
+    </div>
+    <em>瞭解如何在Premiere中以更快的速度從訪談和B卷建立粗略剪輯，而不用拖曳每個剪輯</em>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+    <div>
+    <br>
+  </td>
+</tr>
+</table>
+
+
