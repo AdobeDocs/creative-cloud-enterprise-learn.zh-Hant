@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解時間軸，您可以在其中排列和編輯專案中的視訊、影像、文字和圖形等視訊物件。 時間軸是物件的表示方式，以及構成視訊的物件順序。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427090?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506198?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

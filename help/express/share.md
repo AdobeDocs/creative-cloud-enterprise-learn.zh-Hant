@@ -28,7 +28,7 @@ ht-degree: 0%
 
 瞭解以不同檔案格式（如PNG、JPEG或PDF）下載和共用專案的選項。 將專案發佈到網頁並產生連結以方便存取，或直接排程和分享媒體到社群媒體平台，並提供為每個平台自訂貼文的選項。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426936?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506180?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

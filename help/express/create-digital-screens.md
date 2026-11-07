@@ -33,4 +33,4 @@ ht-degree: 0%
 
 瞭解如何為Office建立吸引人的數位熒幕公告。 使用由Adobe Firefly支援的文字轉範本，您可以產生個人化影像，並留出空間供文字複製。 新增產生式填色和動畫，讓公告更具吸引力。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427119?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506324?captions=chi_hant&quality=12&learn=on&hidetitle=true)

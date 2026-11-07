@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解如何清除影像的特定區域。 或者，您可以使用還原工具來復原影像的部分。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427019?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506189?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

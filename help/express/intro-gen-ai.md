@@ -28,7 +28,7 @@ ht-degree: 0%
 
 瞭解Adobe Express新的Gen AI功能。 使用文字提示，您可以輕鬆建立設計和範本、將元素新增至影像，以及將特殊效果套用至文字。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427018?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506225?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

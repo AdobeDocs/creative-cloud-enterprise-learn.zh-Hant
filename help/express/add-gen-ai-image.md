@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解如何將Adobe Firefly支援的創作AI影像新增至您的創意專案。 根據文字提示產生影像，並使用不同樣式和內容型別的選項來個人化您的內容。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426933?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506261?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

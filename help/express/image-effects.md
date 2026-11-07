@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解將影像和影像效果新增至創意專案的所有不同方式。 以更適合的Adobe Stock圖形取代範本影像。 使用圖層面板來重新排列圖層、搜尋新影像並變更裁切。 裁切的非破壞性特性可讓您隨時變更裁切的形狀。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420226?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506236?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解如何將新的視訊片段新增至時間軸、調整其長度、新增轉場以及分割片段以建立新場景。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427091?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506279?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

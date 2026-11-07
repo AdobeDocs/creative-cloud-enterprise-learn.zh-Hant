@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解如何使用快速動作，按一下即可從影像中移除背景。 移除背景之後，您的影像就可以下載並用於多種用途。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420220?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506224?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

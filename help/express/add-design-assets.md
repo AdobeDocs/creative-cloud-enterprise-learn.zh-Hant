@@ -28,7 +28,7 @@ ht-degree: 0%
 
 瞭解如何將視覺化設計元素新增至專案，讓專案更具吸引力及吸引人。 有四種型別的元素：設計資產、背景、形狀和圖示。 每個元素型別都有數百個不同的元件可供選擇。 每個元素都經過專業設計，可隨時新增至專案。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426935?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506162?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 
