@@ -30,7 +30,7 @@ ht-degree: 0%
 
 為Instagram、Facebook、Twitter、Pinterest和LinkedIn排程社交貼文。 您可以為每個平台選擇特定屬性。 例如，在Instagram上，您可以選擇您的內容是要成為貼文、本文或卷軸。
 
->[!VIDEO](https://video.tv.adobe.com/v/3420242?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506306?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

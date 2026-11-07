@@ -28,7 +28,7 @@ ht-degree: 0%
 
 瞭解如何將範本儲存並分享至您團隊的品牌套件或資料庫。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427098?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506270?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

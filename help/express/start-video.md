@@ -33,7 +33,7 @@ ht-degree: 0%
 
 瞭解開始影片專案的各種方式，包括如何使用社群媒體影片範本。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427070?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506126?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

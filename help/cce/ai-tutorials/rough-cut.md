@@ -14,4 +14,4 @@ ht-degree: 0%
 
 瞭解如何在Premiere中以更快的速度從訪談和B卷中建立粗略剪輯，而不用拖曳每個剪輯。 瞭解文字式編輯如何讓您從文字記錄中挑選對話方塊，以及Media Intelligence如何透過描述熒幕上的內容（例如「手繪壁畫」）來找到B形滾輪。 您仍然可以決定要保留的內容、剪下的內容以及故事的感受。
 
->[!VIDEO](https://video.tv.adobe.com/v/3506011?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506030?captions=chi_hant&quality=12&learn=on&hidetitle=true)

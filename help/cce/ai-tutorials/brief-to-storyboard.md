@@ -14,4 +14,4 @@ ht-degree: 0%
 
 在本教學課程中，Creative技術學家Mary Poplin會示範如何將簡短和幾個參考轉換成分鏡指令碼影格、產生短動作測試，以及並排比較兩個方向，以便您選擇值得製作的專案。 觀看教學課程，並在下一個影片簡報中於Firefly展示板中試用。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505948?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3505985?captions=chi_hant&quality=12&learn=on&hidetitle=true)

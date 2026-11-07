@@ -28,7 +28,7 @@ ht-degree: 0%
 
 探索首頁，讓您輕鬆導覽應用程式。 瞭解快速動作、範本、季節性設計、品牌、資料庫、排程器、教學課程等。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426924?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506360?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

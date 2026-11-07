@@ -28,7 +28,7 @@ ht-degree: 0%
 
 瞭解如何交錯顯示動畫，以獲得吸引某人注意力的完美行為。 調整不同元素的時機，讓使用者更容易閱讀訊息。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426981?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506265?captions=chi_hant&quality=12&learn=on&hidetitle=true)
 
 ## 此系列的其他影片
 

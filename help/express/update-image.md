@@ -33,4 +33,4 @@ ht-degree: 0%
 
 使用產生式填色取代元素、比對字型與顏色來變更文字，以及移除新影像的背景，以快速更新靜態圖形影像。 這是重新使用圖形資產（如財務彙總）的快速輕鬆方法。
 
->[!VIDEO](https://video.tv.adobe.com/v/3427116?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506351?captions=chi_hant&quality=12&learn=on&hidetitle=true)
