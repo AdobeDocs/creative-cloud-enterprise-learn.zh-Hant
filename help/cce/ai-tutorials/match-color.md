@@ -14,4 +14,4 @@ ht-degree: 0%
 
 瞭解如何使用Premiere中的色彩模式，讓快照以不同的方式顯示，看起來像是屬於相同的編輯。 瞭解如何平衡一次鏡頭、將等級複製到類似的剪輯中，以及微調特定顏色（如泳池的藍色），讓您的編輯在剪下與剪下之間感覺一致。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508128?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508160?captions=chi_hant&quality=12&learn=on&hidetitle=true)
