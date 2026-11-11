@@ -14,4 +14,4 @@ ht-degree: 0%
 
 需要在不變更原始像片的情況下讓產品快照相符嗎？ 瞭解如何在Photoshop中為產品像片新增自然陰影，同時保持原始畫素不變。 瞭解「調和」如何產生陰影選項，然後在圖層遮色片上繪圖，以顯示底下的原始像片。 結果符合您品牌的風格，並維持完全可編輯。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508170?captions=chi_hant&quality=12&learn=on&hidetitle=true)
