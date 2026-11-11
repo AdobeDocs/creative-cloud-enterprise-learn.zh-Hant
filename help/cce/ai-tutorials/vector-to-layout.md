@@ -14,4 +14,4 @@ ht-degree: 0%
 
 印表機就緒的檔案意味著要追蹤很多內容：連結、出血、字型和溢排文字。 瞭解如何透過詢問InDesign中的AI助理來檢查列印版面配置是否有出血、溢排文字和缺少字型或連結，以及進行修正。 接著，在Preflight中驗證，並封裝一切以進行移交。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508161?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508188?captions=chi_hant&quality=12&learn=on&hidetitle=true)

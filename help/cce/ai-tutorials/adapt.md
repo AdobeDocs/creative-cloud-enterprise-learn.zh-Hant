@@ -16,4 +16,4 @@ ht-degree: 0%
 
 在本教學課程中，瞭解如何使用「產生式展開」和「產生式填色」來擴充場景，並讓被封鎖的人進入檢視，然後圖層遮色片如何還原您需要的原始畫素。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508170?captions=chi_hant&quality=12&learn=on&hidetitle=true)
