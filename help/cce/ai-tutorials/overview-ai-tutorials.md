@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -164,12 +164,18 @@ ht-degree: 0%
     <em>瞭解如何讓鏡頭以不同的方式亮起，看起來像是屬於同一個編輯</em>
     <br>
   </td>
-  <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Adobe Premiere的新功能：分離提取對話方塊、氣氛和雜訊" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Adobe Premiere的新功能：拉取對話方塊、氣氛和雜訊分開</strong></a>
+    </div>
+    <em>瞭解如何拆解音訊來修復對話方塊</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 
