@@ -1,17 +1,19 @@
 ---
-title: 潤飾速度更快，並保持原始畫素
-description: 瞭解如何在Photoshop中為產品像片新增自然陰影，同時保持原始畫素不變
+title: 使用產生式工具清理和調整影像
+description: 瞭解如何使用Generative Expand和Generative Fill延伸
 feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23110
-source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '91'
+source-wordcount: '100'
 ht-degree: 0%
 ---
 # 使用產生式工具清理和調整影像
 
-需要在不變更原始像片的情況下讓產品快照相符嗎？ 瞭解如何在Photoshop中為產品像片新增自然陰影，同時保持原始畫素不變。 瞭解「調和」如何產生陰影選項，然後在圖層遮色片上繪圖，以顯示底下的原始像片。 結果符合您品牌的風格，並維持完全可編輯。
+您的團隊很喜歡像片，但形狀錯誤。 瞭解如何在Photoshop中展開場景、調整背景，以及將編輯內容與原始影像混合，以保留快照的情感。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508170?captions=chi_hant&quality=12&learn=on&hidetitle=true)
+在本教學課程中，瞭解如何使用「產生式展開」和「產生式填色」來擴充場景，並讓被封鎖的人進入檢視，然後圖層遮色片如何還原您需要的原始畫素。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
