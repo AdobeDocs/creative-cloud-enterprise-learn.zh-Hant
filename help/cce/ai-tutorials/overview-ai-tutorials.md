@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '383'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -39,8 +39,13 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="從草圖到清潔、可編輯的向量" src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>從草圖到清除、可編輯的向量</strong></a>
+    </div>
+    <em>瞭解如何在Illustrator中將粗略的草圖轉換為可編輯的向量圖稿</em>
     <br>
   </td>
   <td>
@@ -144,14 +149,19 @@ ht-degree: 0%
       <img alt="快速取得您的粗略剪輯" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>更快取得粗略資料</strong></a>
+   <a href="rough-cut.md"><strong>更快取得粗略資料</strong></a>
     </div>
     <em>瞭解如何在Premiere中以更快的速度從訪談和B卷建立粗略剪輯，而不用拖曳每個剪輯</em>
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="跨鏡頭符合色彩 — 不需要色輪" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>跨鏡頭符合色彩 — 不需要色輪</strong></a>
+    </div>
+    <em>瞭解如何讓鏡頭以不同的方式亮起，看起來像是屬於同一個編輯</em>
     <br>
   </td>
   <td>

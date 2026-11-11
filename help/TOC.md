@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
+source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
 workflow-type: tm+mt
-source-wordcount: '976'
+source-wordcount: '990'
 ht-degree: 3%
 ---
 
@@ -24,12 +24,14 @@ ht-degree: 3%
     + [總覽](cce/ai-tutorials/overview-ai-tutorials.md)
     + [將平坦向量圖轉換為任何角度 — 不重新繪製](cce/ai-tutorials/turn-flat-vector-art.md)
     + [在幾分鐘內即可形成順暢的向量模式，不必等上數小時](cce/ai-tutorials/seamless-vector.md)
+    + [從草圖到清潔、可編輯的向量](cce/ai-tutorials/sketch-to-clean.md)
     + [午餐前簡短的二十個路線](cce/ai-tutorials/one-brief.md)
     + [從簡介到分鏡指令碼：在生產之前探索影片方向](cce/ai-tutorials/brief-to-storyboard.md)
     + [潤飾速度更快，並保持原始畫素](cce/ai-tutorials/retouch-faster.md)
     + [建立預設集，以便在拍攝中維持一致的顏色](cce/ai-tutorials/build-presets.md)
     + [填滿剪下的空隙：B卷、音訊和快結束的剪輯](cce/ai-tutorials/fill-gaps.md)
     + [快速取得您的粗略剪輯](cce/ai-tutorials/rough-cut.md)
+    + [跨鏡頭符合色彩 — 不需要色輪](cce/ai-tutorials/match-color.md)
   + 教學課程 {#ccetutorials}
     + [適用於內容創作者的Acrobat](cce/acrobat-content-creators.md)
     + [使用CC Libraries改善CC工作流程](cce/cc-workflows-cc-libraries.md)
