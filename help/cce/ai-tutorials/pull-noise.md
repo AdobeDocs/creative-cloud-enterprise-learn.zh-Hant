@@ -14,4 +14,4 @@ ht-degree: 0%
 
 那個有風的屋頂採訪很難聽到。 您不需要剪下。 瞭解如何使用Premiere基本音效面板中的AI增強工具修復隨風錄製的訪談音訊。 將聲音向前拉動，減少背景雜訊，增強音軌，然後使用您擁有的剪輯完成編輯。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508131?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508151?captions=chi_hant&quality=12&learn=on&hidetitle=true)
