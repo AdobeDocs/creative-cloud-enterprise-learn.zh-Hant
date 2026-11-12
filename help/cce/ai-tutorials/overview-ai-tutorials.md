@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # 適用於企業人工智慧的Creative Cloud教學課程
@@ -49,8 +49,13 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="將向量圖移入InDesign版面並封裝以進行移交" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>將向量圖移至InDesign版面配置並封裝以進行移交</strong></a>
+    </div>
+    <em>在InDesign中詢問AI小幫手，瞭解如何檢查列印版面配置</em>
     <br>
   </td>
 </tr>
@@ -118,8 +123,13 @@ ht-degree: 0%
     <br>
   </td>
   <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="使用產生式工具清理和調整影像" src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>使用產生式工具清理並調整影像</strong></a>
+    </div>
+    <em>瞭解如何使用Generative Expand和Generative Fill擴展來增強您的想法</em>
     <br>
   </td>
   <td>
@@ -164,12 +174,18 @@ ht-degree: 0%
     <em>瞭解如何讓鏡頭以不同的方式亮起，看起來像是屬於同一個編輯</em>
     <br>
   </td>
-  <td>
-    <img alt="分隔符號" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Adobe Premiere的新功能：分離提取對話方塊、氣氛和雜訊" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Adobe Premiere的新功能：拉取對話方塊、氣氛和雜訊分開</strong></a>
+    </div>
+    <em>瞭解如何拆解音訊來修復對話方塊</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 

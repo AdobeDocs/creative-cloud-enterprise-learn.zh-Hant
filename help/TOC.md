@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '990'
+source-wordcount: '1021'
 ht-degree: 3%
 ---
 
@@ -29,9 +29,12 @@ ht-degree: 3%
     + [從簡介到分鏡指令碼：在生產之前探索影片方向](cce/ai-tutorials/brief-to-storyboard.md)
     + [潤飾速度更快，並保持原始畫素](cce/ai-tutorials/retouch-faster.md)
     + [建立預設集，以便在拍攝中維持一致的顏色](cce/ai-tutorials/build-presets.md)
+    + [使用產生式工具清理和調整影像](cce/ai-tutorials/adapt.md)
+    + [將向量圖移入InDesign版面並封裝以進行移交](cce/ai-tutorials/vector-to-layout.md)
     + [填滿剪下的空隙：B卷、音訊和快結束的剪輯](cce/ai-tutorials/fill-gaps.md)
     + [快速取得您的粗略剪輯](cce/ai-tutorials/rough-cut.md)
     + [跨鏡頭符合色彩 — 不需要色輪](cce/ai-tutorials/match-color.md)
+    + [Adobe Premiere的新功能：分離提取對話方塊、氣氛和雜訊](cce/ai-tutorials/pull-noise.md)
   + 教學課程 {#ccetutorials}
     + [適用於內容創作者的Acrobat](cce/acrobat-content-creators.md)
     + [使用CC Libraries改善CC工作流程](cce/cc-workflows-cc-libraries.md)
