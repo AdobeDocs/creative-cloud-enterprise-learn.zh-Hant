@@ -30,4 +30,4 @@ ht-degree: 0%
 
 使用Adobe [!DNL Stock]的可編輯向量，將動畫帶入您的電子報圖形中。
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509412?captions=chi_hant&hidetitle=true)

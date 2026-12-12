@@ -30,4 +30,4 @@ ht-degree: 0%
 
 運用Adobe [!DNL Stock]的互動、動畫和可編輯圖稿的力量，以視覺方式呈現財務資訊。
 
->[!VIDEO](https://video.tv.adobe.com/v/331832?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509521?captions=chi_hant&hidetitle=true)

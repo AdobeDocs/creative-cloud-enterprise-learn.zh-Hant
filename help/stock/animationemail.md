@@ -35,4 +35,4 @@ ht-degree: 0%
 
 使用Adobe [!DNL Stock]和Photoshop啟用電子郵件中的停止動作動畫。
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509484?captions=chi_hant&hidetitle=true)

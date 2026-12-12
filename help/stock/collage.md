@@ -32,4 +32,4 @@ ht-degree: 0%
 
 製作吸引注意的海報。 在Adobe [!DNL Stock]中尋找相關影像，並在Adobe Illustrator中設計具有搶眼3D效果的拼貼。
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509295?captions=chi_hant&hidetitle=true)

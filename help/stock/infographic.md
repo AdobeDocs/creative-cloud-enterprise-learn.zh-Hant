@@ -30,4 +30,4 @@ ht-degree: 0%
 
 結合Adobe [!DNL Stock]的各種資產，以視覺上吸引人的資訊圖形形式傳達方針。
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509511?captions=chi_hant&hidetitle=true)
