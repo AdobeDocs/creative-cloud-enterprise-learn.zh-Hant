@@ -30,4 +30,4 @@ ht-degree: 0%
 
 使用Adobe [!DNL Stock]中的元素和After Effects中的動畫樣式，讓您的文字生動活潑。
 
->[!VIDEO](https://video.tv.adobe.com/v/331807?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509304?captions=chi_hant&hidetitle=true)

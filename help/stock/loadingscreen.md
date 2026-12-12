@@ -32,4 +32,4 @@ ht-degree: 0%
 
 從Adobe [!DNL Stock]自訂向量圖稿，為行動應用程式建立令人驚豔的載入畫面動畫。
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509439?captions=chi_hant&hidetitle=true)

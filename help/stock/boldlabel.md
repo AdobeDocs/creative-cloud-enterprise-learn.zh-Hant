@@ -35,4 +35,4 @@ ht-degree: 0%
 
 使用Adobe [!DNL Stock]中逼真的封裝範本，設計並視覺化您的自訂設計。
 
->[!VIDEO](https://video.tv.adobe.com/v/331823?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509349?captions=chi_hant&hidetitle=true)

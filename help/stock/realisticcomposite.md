@@ -30,4 +30,4 @@ ht-degree: 0%
 
 彙集兩張出色的Adobe [!DNL Stock]像片，吸引人們觀看您的社交貼文。
 
->[!VIDEO](https://video.tv.adobe.com/v/331836?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509466?captions=chi_hant&hidetitle=true)
